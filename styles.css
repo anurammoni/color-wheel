@@ -1,0 +1,70 @@
+* {
+  margin: 0 auto;
+  width: 950px;
+}
+
+
+
+canvas {
+  display: block;
+    margin: 3vh auto;
+
+}
+
+/* FIX SLIDER STYLES */
+
+
+/* Styles the whole slider */
+.mySliders{
+
+  width: 10vh;
+  background-color: rgba(90,156,184,0);
+  margin: 2vw;
+  padding-left: 2vw;
+  transform: rotate(-90deg);
+  
+  /* Removes some defaults */
+  -webkit-appearance: none;
+}
+
+
+/* These styles affect what happens when the cursor is focused on the slider (i.e. clicking it) */
+.mySliders:focus {
+
+  /* Stops the default outline showing up */
+  outline: none;
+}
+
+/* This is the "track" that the slider sits on  */
+.mySliders::-webkit-slider-runnable-track {
+  background: #d1d5ffae;
+  height: 6px;
+    border-radius: 8px;
+  -webkit-appearance: none;
+  
+  /* Turns the cursor into the hand pointer icon when hovering over the slider  */
+  cursor: pointer;
+  
+}
+
+/* This is the moveable bit of the slider, known as the "thumb"*/
+.mySliders::-webkit-slider-thumb {
+  width: 10px;
+  height: 20px;
+  background: #743CC1;
+  cursor: pointer;
+  -webkit-appearance: none;
+  
+  /* negative top padding moves it up */
+  margin-top: -7px;
+
+  
+  /* Border radius gives rounded corners, if they're big enough, you end up with circles */
+  border-radius: 18px;
+  
+}
+
+.mySliders::-webkit-slider-thumb:hover {
+      background: #8E78D7;
+}
+
